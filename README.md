@@ -203,15 +203,6 @@ curl -X GET http://localhost:8080/api/users/me \
   -H "Authorization: Bearer {seu_token_aqui}"
 ```
 
-## 🎯 Próximos Passos
-
-- [ ] Refresh Token
-- [ ] Logout
-- [ ] Recuperação de senha
-- [ ] Atualização de perfil
-- [ ] Testes unitários e de integração
-- [ ] Documentação com Swagger/OpenAPI
-
 ## 📄 Licença
 
 Este projeto é um exemplo educacional.
